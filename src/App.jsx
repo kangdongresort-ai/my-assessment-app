@@ -68,7 +68,7 @@ const App = () => {
     common: [
       { 
         id: 1, 
-        title: '고객만족 (Service Mind)', 
+        title: '고객만족 (Service Mind)111', 
         def: '고객(내,외부)의 요구를 정확히 파악하여 신속하고 친절하게 대응하며 차별화된 환대 서비스를 제공하는 행동', 
         factors: '서비스 이미지 제고, 대인이해력, 능동적 태도, 불만 고객 응대, 신속·정확한 처리', 
         levels: [
